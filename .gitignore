@@ -1,0 +1,15 @@
+bin/
+build/
+data/
+docs/
+logs/
+output/
+*.pdf
+ST5004CEM*
+scripts/generate_pdfs.py
+logs/*.tmp
+*.o
+*.exe
+*.out
+.vscode/
+.idea/
